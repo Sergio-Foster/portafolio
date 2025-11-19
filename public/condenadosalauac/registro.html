@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img 
+                    class="w-25"
+                    src="/assets/logo-fdi.png" 
+                    alt="Un círculo con un compás abierto y un engrane encima de olas">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                              <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                Menu
+                            </a>
+                        </li>
+                            
+                            
+                                <li class="nav-item">
+                            <a href="registro_asistencia.html" class="nav-link">
+                                Asistencia
+                            </a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a href="registro_inscripciones.html" class="nav-link">
+                                Inscripciones
+                            </a>
+                        </li>
+                    
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+    <div class="mtd5">
+   <center> <h1>Registro</h1></center>
+    </div>
+        <br>
+
+    <form
+    method = "post"
+    action = "https://fi.jcaguilar.dev/v1/escuela/persona" >  
+    <label for="A1">Nombre: </label>
+    <input  class="from-control"  id="A1" name = "nombre" type="text">
+    <br><br>
+    <label for="A2">Apellido: </label>
+    <input class="from-control" id="A2" name = "apellido" type="text">
+    <br><br>
+    <label for="sex1">Hombre: </label>
+    <input type="radio" value="H" name="sexo" id="sex1">
+    <label for="sex2">Mujer: </label>
+    <input type="radio" value="M" name="sexo" id="sex2">
+    <label for="sex3">Otro: </label>
+    <input type="radio" value="O" name="sexo" id="sex3">
+    <br><br>
+    <label for="d1">Fecha de nacimiento: </label>
+    <input name="fh_nac" type="date" id="d1">
+    <br><br>
+    <label for="s1"> Escoje tu rol: </label>
+    <select name="id_rol" id="s1">
+        <option value="1">alumno</option>
+        <option value="2">profesor</option>
+        <option value="3">administrativo</option>
+        <option value="4">otro</option>
+    </select>
+    <br><br>
+   <center><input type="submit" class="btn btn-success" value="Guardar">
+   &nbsp;&nbsp;&nbsp;
+    <input type="button" class="btn btn-info" value="Volver" onclick="window.location.href='index.html';"></center>
+    </form>   
+</div>
+</body>
+</html>
